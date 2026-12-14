@@ -1,0 +1,31 @@
+id,question,expected_documents
+Q001,What is the UAE's policy position on artificial intelligence?,public_policy_ai.pdf
+Q002,What are the main objectives of the UAE National Space Policy?,public_policy_space.pdf
+Q003,What is the purpose of the UAE Data Sharing Policy?,public_policy_data_sharing.pdf
+Q004,What does the UAE Digital Wellbeing Policy aim to achieve?,public_policy_digital_wellbeing.pdf
+Q005,What are economic clusters intended to achieve in the UAE?,public_policy_economic_clusters.pdf
+Q006,What are the main objectives of the UAE's environmental policy?,public_policy_environment.pdf
+Q007,What is the purpose of the Public Policy Development Guidebook?,public_policy_guidebook.pdf
+Q008,What does the National Heritage Policy focus on?,public_policy_national_heritage.pdf
+Q009,What is the purpose of the National Policy for the Record of Statistics?,public_policy_record_of_statistics.pdf
+Q010,What are the objectives of the UAE's National Policy for Scientific Research?,public_policy_research.pdf
+Q011,How does the UAE intend to position itself internationally in emerging technologies?,public_policy_ai.pdf
+Q012,How does the UAE plan to strengthen cooperation with other countries in artificial intelligence?,public_policy_ai.pdf
+Q013,What role does the UAE see for technological innovation in its future development?,public_policy_science_technology.pdf
+Q014,How does the UAE intend to develop its capabilities beyond Earth and in the space sector?,public_policy_space.pdf
+Q015,How does the government approach the responsible use of digital technologies by individuals?,public_policy_digital_wellbeing.pdf
+Q016,How does the UAE intend to make better use of information held by different government entities?,public_policy_data_sharing.pdf
+Q017,How does the UAE plan to strengthen its research and innovation ecosystem?,public_policy_research.pdf
+Q018,How does the UAE intend to preserve and promote elements of its cultural identity?,public_policy_national_heritage.pdf
+Q019,How does the UAE intend to use international cooperation to support technological development?,"public_policy_ai.pdf, public_policy_science_technology.pdf"
+Q020,What role can government information play in improving decision-making and public services?,"public_policy_data_sharing.pdf, public_policy_record_of_statistics.pdf"
+Q021,How does the UAE connect innovation with economic development?,"public_policy_ai.pdf, public_policy_science_technology.pdf, public_policy_economic_clusters.pdf"
+Q022,What approach does the UAE take toward protecting its environment while pursuing economic development?,"public_policy_environment.pdf, national_framework_sustainable_development.pdf"
+Q023,How does the UAE view the development of advanced scientific capabilities as part of its national development?,"public_policy_science_technology.pdf, public_policy_research.pdf"
+Q024,How does the UAE seek to balance technological progress with societal wellbeing?,"public_policy_ai.pdf, public_policy_digital_wellbeing.pdf"
+Q025,"What are the UAE's priorities for AI, scientific research, and technological development?","public_policy_ai.pdf, public_policy_research.pdf, public_policy_science_technology.pdf"
+Q026,What policies address the UAE's environmental and sustainable development objectives?,"public_policy_environment.pdf, national_framework_sustainable_development.pdf"
+Q027,What policies address the use of technology while considering its effects on society?,"public_policy_ai.pdf, public_policy_digital_wellbeing.pdf"
+Q028,"How do data, statistics, and research contribute to evidence-based government decision-making?","public_policy_data_sharing.pdf, public_policy_record_of_statistics.pdf, public_policy_research.pdf"
+Q029,"If the UAE wanted to become a global hub for emerging technology, which policies would be most relevant to that objective?","public_policy_ai.pdf, public_policy_science_technology.pdf, public_policy_space.pdf"
+Q030,"Which government policies would be relevant to a programme designed to improve innovation, economic diversification, and technological competitiveness?","public_policy_ai.pdf, public_policy_economic_clusters.pdf, public_policy_science_technology.pdf"

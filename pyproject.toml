@@ -1,0 +1,17 @@
+[project]
+name = "legal-rag"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=2.27.0",
+    "huggingface-hub>=1.33.0",
+    "langchain>=1.4.3",
+    "langchain-text-splitters>=1.1.2",
+    "pandas>=3.0.6",
+    "pillow>=13.0.0",
+    "pymupdf>=1.28.2",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.1.0",
+]
